@@ -132,7 +132,6 @@ function database(): PDO
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
         PDO::ATTR_EMULATE_PREPARES => false,
     ];
-<<<<<<< HEAD
     $sslCa = getenv('CAFECITO_DB_SSL_CA') ?: '/etc/ssl/certs/ca-certificates.crt';
     if (is_readable($sslCa)) {
         $options[PDO::MYSQL_ATTR_SSL_CA] = $sslCa;
@@ -146,8 +145,7 @@ function database(): PDO
         }
         if (defined('PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT')) {
             $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
-        }
->>>>>>> 51bba1092b634e3aa793d2daccb6c36e4826dc37
+        }93d2daccb6c36e4826dc37
     }
 
     $pdo = new PDO($dsn, $user, $password, $options);
