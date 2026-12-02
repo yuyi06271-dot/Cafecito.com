@@ -136,7 +136,6 @@ function database(): PDO
     if (is_readable($sslCa)) {
         $options[PDO::MYSQL_ATTR_SSL_CA] = $sslCa;
         $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
-=======
 
     if (!in_array($host, ['127.0.0.1', 'localhost'], true) && defined('PDO::MYSQL_ATTR_SSL_CA')) {
         $caPath = '/etc/ssl/certs/ca-certificates.crt';
