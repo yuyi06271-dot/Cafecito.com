@@ -144,7 +144,6 @@ function database(): PDO
         }
         if (defined('PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT')) {
             $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
-        }93d2daccb6c36e4826dc37
     }
 
     $pdo = new PDO($dsn, $user, $password, $options);
