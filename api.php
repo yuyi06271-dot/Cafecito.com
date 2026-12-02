@@ -429,8 +429,8 @@ try {
                  WHERE payment_status = 'paid'
                    AND created_at >= CURRENT_DATE - INTERVAL 6 DAY
                    AND created_at < CURRENT_DATE + INTERVAL 1 DAY
-                 GROUP BY DATE(created_at)
-                 ORDER BY DATE(created_at)"
+                 GROUP BY DATE_FORMAT(created_at, '%Y-%m-%d')
+                 ORDER BY DATE_FORMAT(created_at, '%Y-%m-%d')"
             )->fetchAll();
             $bestSellers = $pdo->query(
                 "SELECT oi.product_name, SUM(oi.quantity) AS quantity
