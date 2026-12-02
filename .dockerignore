@@ -1,0 +1,17 @@
+.git
+.github
+.vscode
+.idea
+.env
+.env.*
+**/*.log
+**/*.sql.gz
+**/*.dump
+**/*.bak
+node_modules
+vendor
+uploads/staff/documents
+uploads/staff/photos
+tests
+README.md
+DOCUMENTACION_IMPLEMENTACION.md
