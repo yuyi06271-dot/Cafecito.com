@@ -123,7 +123,7 @@ function database(): PDO
     $password = $databaseSettings['DB_PASS'] ?: '';
     $port = $databaseSettings['DB_PORT'] ?: '3306';
     if (!ctype_digit((string) $port) || (int) $port < 1 || (int) $port > 65535) {
-        throw new RuntimeException('CAFECITO_DB_PORT debe ser un puerto válido entre 1 y 65535.');
+        throw new RuntimeException('DB_PORT debe ser un puerto válido entre 1 y 65535.');
     }
     $dsn = "mysql:host={$host};port={$port};dbname={$name};charset=utf8mb4";
 
@@ -139,7 +139,8 @@ function database(): PDO
             $options[PDO::MYSQL_ATTR_SSL_CA] = $caPath;
         }
         if (defined('PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT')) {
-            $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
+            $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
+        }
     }
 
     $pdo = new PDO($dsn, $user, $password, $options);
