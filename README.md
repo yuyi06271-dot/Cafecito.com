@@ -6,7 +6,7 @@ Aplicación PHP nativa con MySQL para catálogo, administración, pedidos por es
 
 1. Inicia Apache y MySQL.
 2. Para una base nueva, importa `database.sql`. Para una instalación existente, ejecuta primero las migraciones previas del proyecto (`database_migration_categories.sql`, `database_migration_product_inventory.sql`, `database_migration_drink_sizes.sql`, las migraciones de personalizaciones, banners, stock y perfiles de personal) y al final `database_migration_roles_orders.sql` y `database_migration_cash_payment_tickets.sql`. Haz una copia de seguridad antes de modificar una base con datos; cada migración se ejecuta una sola vez.
-3. La configuración de base de datos local predeterminada es `127.0.0.1`, base `cafecito`, usuario `root` y contraseña vacía. Configura `CAFECITO_DB_HOST`, `CAFECITO_DB_NAME`, `CAFECITO_DB_USER` y `CAFECITO_DB_PASSWORD` en Apache si usas otros datos.
+3. La configuración de base de datos local predeterminada es `127.0.0.1`, base `cafecito`, usuario `root` y contraseña vacía. Configura `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` y `DB_PASS` en Apache si usas otros datos.
 4. Configura las credenciales de Stripe y, opcionalmente, SMS Masivos desde PowerShell **como administrador**. El asistente las solicita localmente y las guarda en `C:\xampp\apache\conf\extra\cafecito-secrets.conf`, fuera de `htdocs`; no pegues llaves en el chat ni en archivos del proyecto:
 
    ```powershell
