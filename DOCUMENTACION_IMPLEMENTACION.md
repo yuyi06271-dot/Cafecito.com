@@ -45,7 +45,7 @@ Configura las variables en el entorno de Apache/PHP, no en archivos servidos por
 | Variable | Uso |
 |---|---|
 | `APP_ENV` | En `production`, requiere las variables de base de datos y evita usar las credenciales locales predeterminadas. |
-| `CAFECITO_DB_HOST`, `CAFECITO_DB_PORT`, `CAFECITO_DB_NAME`, `CAFECITO_DB_USER`, `CAFECITO_DB_PASSWORD` | Conexión PDO a MySQL. Puerto predeterminado: 3306. |
+| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASS` | Conexión PDO a MySQL/TiDB. Puerto predeterminado: 3306. Las conexiones remotas habilitan SSL cuando está disponible y verifican el certificado del servidor. |
 | `CAFECITO_STRIPE_PUBLIC_KEY` | Inicializar Stripe.js en el navegador; clave pública. |
 | `CAFECITO_STRIPE_SECRET_KEY` | Crear y verificar PaymentIntents desde PHP. Nunca se envía al navegador. |
 | `CAFECITO_SMS_API_KEY` | Autenticación de API SMS desde PHP. |
